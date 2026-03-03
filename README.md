@@ -1,16 +1,15 @@
-## Hi there 👋
+## Hello, I'm Christian Rapp 👋
 
-<!--
-**C-R-R/C-R-R** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+#Education
 
-Here are some ideas to get you started:
+- I majored in Information Systems and Technolgy at ODU, graduated in December 2025
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#Skills
+
+- Systems Analysis
+- Project Management
+- Web Development
+
+#Update
+
+- I am currently working on obtaining my CAPM (Certified Associate of Project Management) 
